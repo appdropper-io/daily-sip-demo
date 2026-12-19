@@ -6,7 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'water_log.dart';
 
-const brand = Color(0xFF0D9488);
+const brand = Color(0xFF0F766E);
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
