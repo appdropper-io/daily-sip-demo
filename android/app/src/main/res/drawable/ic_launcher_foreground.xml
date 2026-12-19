@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A water drop inside a three-quarters-full ring. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M54,27 A27,27 0 1 1 53.99,27 Z"
+        android:strokeColor="#55FFFFFF"
+        android:strokeWidth="6" />
+    <path
+        android:pathData="M54,27 A27,27 0 1 1 27,54"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="6" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M54,37 C54,37 43,50 43,58 A11,11 0 0 0 65,58 C65,50 54,37 54,37 Z" />
+</vector>
