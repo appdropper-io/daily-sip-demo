@@ -6,7 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'water_log.dart';
 
-const violet = Color(0xFF7C3AED);
+const brand = Color(0xFF0F766E);
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -21,7 +21,7 @@ class DailySipApp extends StatelessWidget {
 
   ThemeData _theme(Brightness brightness) => ThemeData(
     colorScheme: ColorScheme.fromSeed(
-      seedColor: violet,
+      seedColor: brand,
       brightness: brightness,
       dynamicSchemeVariant: DynamicSchemeVariant.fidelity,
     ),
